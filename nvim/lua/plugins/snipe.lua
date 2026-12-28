@@ -14,9 +14,13 @@ return {
     sort = "last",
     ui = {
       position = "center",
+      text_align = "file-first",
       preselect = function()
         return 2
       end,
+      open_win_override = {
+        width = 45,
+      },
     },
   },
 }
